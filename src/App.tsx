@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react"
 import findYourZodiacImage from "./assets/findyourzodiac1.png"
-import homeImage from "./assets/home image.png"
+import homeImage from "./assets/home page.png"
 import mccartanBrosImage from "./assets/mc cartan.png"
 import monogram from "./assets/monogram.png"
 import oatloopPage1 from "./assets/oatloop-page-1.png"
