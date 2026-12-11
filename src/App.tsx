@@ -73,6 +73,12 @@ const projects = [
 const experiences = [
   [
     "UI/UX Designer",
+    "Cyhive IT Solutions",
+    "Sept 2026 — Present",
+    "Designed user-focused digital experiences, creating intuitive UI layouts, prototypes, and design systems.",
+  ],
+  [
+    "UI/UX Designer",
     "Waiktech Limited",
     "Feb 2026 — May 2026",
     "Designed user-focused web and mobile experiences, creating UI layouts, prototypes, design systems, and branded visuals.",
